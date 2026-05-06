@@ -1,0 +1,4 @@
+name: "WaterdogLogger"
+main: "me.apip.wdlogger.WaterdogLogger"
+version: "1.0"
+author: "Afif87123"
